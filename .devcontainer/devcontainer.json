@@ -1,0 +1,14 @@
+{
+  "name": "API Express TypeScript",
+  "image": "mcr.microsoft.com/devcontainers/typescript-node:26-trixie",
+  "forwardPorts": [3000],
+  "portsAttributes": {
+    "3000": { "label": "API" }
+  },
+  "postCreateCommand": "if [ -f package.json ]; then npm install; fi",
+  "customizations": {
+    "vscode": {
+      "extensions": ["humao.rest-client", "mongodb.mongodb-vscode"]
+    }
+  }
+}

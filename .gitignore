@@ -1,0 +1,11 @@
+# Dépendances (réinstallées avec npm install)
+node_modules/
+ 
+# Code JavaScript généré par tsc
+dist/
+ 
+# Secrets : ne JAMAIS publier
+.env
+ 
+# Journaux
+*.log
